@@ -1,0 +1,146 @@
+.auth-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #d83491 0%, #9a3d71 100%);
+  padding: 2rem;
+}
+
+.auth-card {
+  background: white;
+  padding: 3rem;
+  border-radius: 16px;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+  width: 100%;
+  max-width: 400px;
+  text-align: center;
+}
+
+.app.dark .auth-card {
+  background: #2d3748;
+  color: #e2e8f0;
+}
+
+.auth-card h2 {
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 0.5rem;
+  color: #1f2937;
+}
+
+.app.dark .auth-card h2 {
+  color: #f9fafb;
+}
+
+.auth-card p {
+  color: #6b7280;
+  margin-bottom: 2rem;
+}
+
+.app.dark .auth-card p {
+  color: #d1d5db;
+}
+
+.auth-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.auth-form .form-group {
+  margin-bottom: 0;
+}
+
+.auth-form input {
+  width: 100%;
+  padding: 1rem;
+  border: 2px solid #e5e7eb;
+  border-radius: 8px;
+  font-size: 1rem;
+  transition: border-color 0.2s ease;
+  box-sizing: border-box;
+}
+
+.auth-form input:focus {
+  outline: none;
+  border-color: #4a90b7;
+}
+
+.app.dark .auth-form input {
+  background: #4a5568;
+  border-color: #4a5568;
+  color: #e2e8f0;
+}
+
+.app.dark .auth-form input::placeholder {
+  color: #a0aec0;
+}
+
+.auth-button {
+  background: linear-gradient(135deg, #d83490 0%, #9a3d71 100%);
+  color: white;
+  border: none;
+  padding: 1rem;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.2s ease;
+  margin-top: 1rem;
+}
+
+.auth-button:hover {
+  transform: translateY(-2px);
+}
+
+.auth-switch {
+  margin-top: 2rem;
+  padding-top: 2rem;
+  border-top: 1px solid #e5e7eb;
+}
+
+.app.dark .auth-switch {
+  border-top-color: #4a5568;
+}
+
+.auth-switch p {
+  margin: 0;
+  color: #6b7280;
+}
+
+.app.dark .auth-switch p {
+  color: #d1d5db;
+}
+
+.switch-button {
+  background: none;
+  border: none;
+  color: #0c101f;
+  cursor: pointer;
+  font-weight: 600;
+  text-decoration: underline;
+}
+
+.switch-button:hover {
+  color: #07080e;
+}
+
+.app.dark .switch-button {
+  color: #90cdf4;
+}
+
+.app.dark .switch-button:hover {
+  color: #47b5d3;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .auth-container {
+    padding: 1rem;
+  }
+  
+  .auth-card {
+    padding: 2rem;
+  }
+}

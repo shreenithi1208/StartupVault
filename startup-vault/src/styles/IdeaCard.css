@@ -1,0 +1,150 @@
+.idea-card {
+  background: white;
+  border-radius: 12px;
+  padding: 1.5rem;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+  border: 1px solid #e5e7eb;
+  height: fit-content;
+}
+
+.idea-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+.app.dark .idea-card {
+  background: #2d3748;
+  border-color: #4a5568;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+}
+
+.card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 1rem;
+  gap: 1rem;
+}
+
+.idea-title {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: #1f2937;
+  margin: 0;
+  flex: 1;
+}
+
+.app.dark .idea-title {
+  color: #f9fafb;
+}
+
+.category-badge {
+  background: #3b82f6;
+  color: white;
+  padding: 0.25rem 0.75rem;
+  border-radius: 20px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.idea-description {
+  color: #6b7280;
+  margin-bottom: 1.5rem;
+  line-height: 1.6;
+}
+
+.app.dark .idea-description {
+  color: #d1d5db;
+}
+
+.card-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-top: 1px solid #f3f4f6;
+  padding-top: 1rem;
+}
+
+.app.dark .card-footer {
+  border-top-color: #4a5568;
+}
+
+.date-created {
+  font-size: 0.875rem;
+  color: #9ca3af;
+}
+
+.app.dark .date-created {
+  color: #a0aec0;
+}
+
+.card-actions {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.edit-button,
+.delete-button {
+  background: none;
+  border: 1px solid #e5e7eb;
+  padding: 0.5rem 0.75rem;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 0.875rem;
+  transition: all 0.2s ease;
+}
+
+.edit-button {
+  color: #3b82f6;
+  border-color: #3b82f6;
+}
+
+.edit-button:hover {
+  background: #3b82f6;
+  color: white;
+}
+
+.delete-button {
+  color: #ef4444;
+  border-color: #ef4444;
+}
+
+.delete-button:hover {
+  background: #ef4444;
+  color: white;
+}
+
+.app.dark .edit-button,
+.app.dark .delete-button {
+  border-color: #4a5568;
+}
+
+.app.dark .edit-button {
+  color: #60a5fa;
+}
+
+.app.dark .delete-button {
+  color: #f87171;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .card-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.5rem;
+  }
+  
+  .card-footer {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1rem;
+  }
+  
+  .card-actions {
+    width: 100%;
+    justify-content: flex-end;
+  }
+}
